@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALYSA NISFI MAURAN — Portofolio</title>
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- File CSS Terpisah -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==================== HEADER / NAVIGASI ==================== -->
+  <header class="sticky-top bg-white bg-opacity-75 backdrop-blur border-bottom border-pastel-100">
+    <nav class="navbar navbar-expand-md py-2">
+      <div class="container max-w-5xl">
+        <!-- Nama / Brand -->
+        <a href="#home" class="navbar-brand d-flex align-items-center gap-2.5 text-decoration-none brand-group m-0">
+          <span class="brand-avatar rounded-3 bg-gradient-pastel text-white fw-bold d-flex align-items-center justify-content-center shadow-sm">
+            A
+          </span>
+          <span class="fw-bold text-slate-800 tracking-tight fs-6">
+            Alysa Nisfi Mauran
+          </span>
+        </a>
+
+        <!-- Menu Navigasi Desktop -->
+        <div class="d-none d-md-flex align-items-center gap-4">
+          <a href="#about" data-i18n="nav_about" class="nav-link-custom text-decoration-none">Tentang Saya</a>
+          <a href="#skills" data-i18n="nav_skills" class="nav-link-custom text-decoration-none">Keahlian</a>
+          <a href="#certificates" data-i18n="nav_cert" class="nav-link-custom text-decoration-none">Sertifikat</a>
+          <a href="#contact" data-i18n="nav_contact" class="nav-link-custom text-decoration-none">Kontak</a>
+        </div>
+
+        <!-- Tombol Pengalih 2 Bahasa (ID / EN) -->
+        <div class="d-flex align-items-center bg-pastel-50 p-1 rounded-pill border border-pastel-200 shadow-inner">
+          <button
+            id="btn-lang-id"
+            onclick="setLanguage('id')"
+            class="btn btn-sm rounded-pill fw-bold px-3 py-1 lang-btn-active"
+            aria-label="Bahasa Indonesia"
+          >
+            ID
+          </button>
+          <button
+            id="btn-lang-en"
+            onclick="setLanguage('en')"
+            class="btn btn-sm rounded-pill fw-bold px-3 py-1 lang-btn-inactive"
+            aria-label="English"
+          >
+            EN
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Menu Navigasi Mobile -->
+    <div class="d-md-none d-flex align-items-center justify-content-around py-2 px-3 bg-pastel-50 border-top border-pastel-100 mobile-nav">
+      <a href="#about" data-i18n="nav_about" class="text-decoration-none px-2 py-1 rounded-2">Tentang Saya</a>
+      <a href="#skills" data-i18n="nav_skills" class="text-decoration-none px-2 py-1 rounded-2">Keahlian</a>
+      <a href="#certificates" data-i18n="nav_cert" class="text-decoration-none px-2 py-1 rounded-2">Sertifikat</a>
+      <a href="#contact" data-i18n="nav_contact" class="text-decoration-none px-2 py-1 rounded-2">Kontak</a>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION (TENGAH ATAS) ==================== -->
+  <main id="home" class="bg-pastel-mesh">
+    <section class="container max-w-4xl pt-5 pb-4 pt-sm-5 pb-sm-5 text-center d-flex flex-column align-items-center">
+      
+      <!-- 1. Teks Tengah Atas: Selamat Datang -->
+      <div class="d-inline-flex align-items-center gap-2 px-4 py-2 rounded-pill bg-pastel-100 border border-pastel-200 text-pastel-800 fw-semibold shadow-sm mb-4 welcome-pill">
+        <span class="pulse-dot rounded-circle bg-pastel-400"></span>
+        <span data-i18n="welcome_text">Selamat Datang</span>
+      </div>
+
+      <!-- 2. Foto Profil Persegi Panjang Rasio 4:3: profil.jpeg -->
+      <div class="position-relative mb-4 w-100 profile-wrapper animate-float">
+        <div class="profile-glow rounded-4"></div>
+        <div class="position-relative w-100 ratio ratio-4x3 rounded-4 p-2 bg-white shadow-soft profile-ring overflow-hidden">
+          <img
+            src="profil.jpeg"
+            alt="Foto Profil Alysa Nisfi Mauran"
+            class="w-100 h-100 object-fit-cover rounded-3 bg-pastel-50"
+            onerror="this.onerror=null; this.src='https://placehold.co/600x450/E0F2FE/0284C7?text=profil.jpeg+(4x3)';"
+          />
+        </div>
+      </div>
+
+      <!-- 3. Nama Lengkap di Bawah Foto Profil (Gradasi Biru Putih) -->
+      <div class="name-banner px-4 py-2 rounded-4 mb-4">
+        <h1 class="hero-gradient-name fw-extrabold text-uppercase m-0">
+          ALYSA NISFI MAURAN
+        </h1>
+      </div>
+
+      <!-- Badge Identitas dengan Logo Vektor (Pelajar TJKT, SMKN 1 Kota Blitar, Paskibra) -->
+      <div class="d-flex flex-wrap align-items-center justify-content-center gap-3 mb-5 max-w-3xl">
+        <!-- Logo & Badge 1: Pelajar TJKT -->
+        <div class="identity-badge d-inline-flex align-items-center gap-2.5 px-3 py-2 rounded-4 bg-white border border-pastel-200 shadow-sm">
+          <div class="badge-icon-box rounded-3 bg-pastel-100 text-pastel-600 d-flex align-items-center justify-content-center flex-shrink-0">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="14" width="20" height="6" rx="2" />
+              <path d="M6 17h.01M10 17h.01" stroke-linecap="round" />
+              <path d="M7 14V9a2 2 0 012-2h6a2 2 0 012 2v5" />
+              <circle cx="12" cy="4" r="1.5" fill="currentColor" />
+              <path d="M9.5 5.5a3.5 3.5 0 015 0" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="text-start">
+            <span data-i18n="badge_tjkt_title" class="d-block fw-bold text-slate-800 small lh-sm">Pelajar TJKT</span>
+            <span data-i18n="badge_tjkt_sub" class="d-block fw-medium text-pastel-600 extra-small">Jaringan & Telekomunikasi</span>
+          </div>
+        </div>
+
+        <!-- Logo & Badge 2: SMKN 1 Kota Blitar -->
+        <div class="identity-badge d-inline-flex align-items-center gap-2.5 px-3 py-2 rounded-4 bg-white border border-pastel-200 shadow-sm">
+          <div class="badge-icon-box rounded-3 bg-lavender-100 text-lavender-600 d-flex align-items-center justify-content-center flex-shrink-0">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 21h18" stroke-linecap="round" />
+              <path d="M5 21V9l7-4 7 4v12" stroke-linejoin="round" />
+              <path d="M9 21v-6h6v6" stroke-linejoin="round" />
+              <path d="M12 2v3" stroke-linecap="round" />
+              <circle cx="12" cy="10" r="1.5" fill="currentColor" />
+            </svg>
+          </div>
+          <div class="text-start">
+            <span class="d-block fw-bold text-slate-800 small lh-sm">SMKN 1 KOTA BLITAR</span>
+            <span data-i18n="badge_school_sub" class="d-block fw-medium text-lavender-600 extra-small">Sekolah Menengah Kejuruan</span>
+          </div>
+        </div>
+
+        <!-- Logo & Badge 3: PASKIBRA -->
+        <div class="identity-badge d-inline-flex align-items-center gap-2.5 px-3 py-2 rounded-4 bg-white border border-pastel-200 shadow-sm">
+          <div class="badge-icon-box rounded-3 bg-rose-100 d-flex align-items-center justify-content-center flex-shrink-0">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M5 3v18" stroke="#E11D48" stroke-width="2" stroke-linecap="round" />
+              <path d="M5 4h13l-1.5 3.5L18 11H5V4z" fill="#EF4444" />
+              <path d="M5 7.5h11.5L18 11H5V7.5z" fill="#FFFFFF" />
+              <path d="M5 4h13l-1.5 3.5L18 11H5V4z" stroke="#E11D48" stroke-width="1.3" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="text-start">
+            <span class="d-block fw-bold text-slate-800 small lh-sm">PASKIBRA</span>
+            <span data-i18n="badge_paskibra_sub" class="d-block fw-medium text-rose-600 extra-small">Aktif Sejak SMP</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. About Me di Bawah Nama -->
+      <div id="about" class="w-100 max-w-2xl bg-white rounded-5 p-4 p-sm-5 border border-pastel-200 shadow-card text-center scroll-mt-24">
+        <span data-i18n="about_label" class="d-inline-block extra-small fw-bold text-uppercase tracking-widest text-pastel-600 mb-2">
+          Tentang Saya
+        </span>
+        <p data-i18n="about_desc" class="fs-5 text-slate-700 lh-base fw-medium mb-0">
+          Saya pelajar jurusan TJKT di SMKN 1 Kota Blitar dan aktif ekstrakurikuler Paskibra sejak SMP.
+        </p>
+
+        <!-- Kartu Visual Mini di Dalam About Me -->
+        <div class="row g-2 g-sm-3 mt-4 pt-4 border-top border-pastel-100">
+          <div class="col-4">
+            <div class="d-flex flex-column align-items-center p-2.5 rounded-4 bg-pastel-50">
+              <div class="mini-icon rounded-circle bg-white text-pastel-600 d-flex align-items-center justify-content-center shadow-sm mb-2">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" />
+                </svg>
+              </div>
+              <span data-i18n="mini_tjkt" class="extra-small fw-bold text-slate-800">Jurusan TJKT</span>
+            </div>
+          </div>
+
+          <div class="col-4">
+            <div class="d-flex flex-column align-items-center p-2.5 rounded-4 bg-lavender-50">
+              <div class="mini-icon rounded-circle bg-white text-lavender-600 d-flex align-items-center justify-content-center shadow-sm mb-2">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                </svg>
+              </div>
+              <span class="extra-small fw-bold text-slate-800">SMKN 1 Blitar</span>
+            </div>
+          </div>
+
+          <div class="col-4">
+            <div class="d-flex flex-column align-items-center p-2.5 rounded-4 bg-rose-50">
+              <div class="mini-icon rounded-circle bg-white text-rose-600 d-flex align-items-center justify-content-center shadow-sm mb-2">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9" />
+                </svg>
+              </div>
+              <span class="extra-small fw-bold text-slate-800">Paskibra</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BAGIAN KEAHLIAN / SKILLS (DI ATAS SERTIFIKAT, TANPA PERSENTASE) ==================== -->
+    <section id="skills" class="container max-w-5xl py-5 scroll-mt-20">
+      <div class="text-center mb-5">
+        <span data-i18n="skills_badge" class="d-inline-block px-3 py-1 rounded-pill bg-lavender-100 text-lavender-700 extra-small fw-bold text-uppercase tracking-wider mb-2">
+          Kompetensi Diri
+        </span>
+        <h2 data-i18n="skills_title" class="h2 fw-extrabold text-lavender-700 m-0">
+          Keahlian & Bidang Minat
+        </h2>
+      </div>
+
+      <div class="row g-4">
+        <!-- Kategori 1: Bidang TJKT -->
+        <div class="col-12 col-md-6">
+          <div class="h-100 bg-white rounded-5 p-4 p-sm-5 border border-pastel-200 shadow-card">
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <div class="cat-icon-box rounded-4 bg-pastel-100 text-pastel-600 d-flex align-items-center justify-content-center flex-shrink-0">
+                <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="skill_cat_tjkt" class="h5 fw-bold text-pastel-800 mb-1">
+                  Teknik Jaringan Komputer & Telekomunikasi
+                </h3>
+                <p class="extra-small text-slate-500 m-0">SMKN 1 Kota Blitar</p>
+              </div>
+            </div>
+
+            <!-- Daftar Keahlian TJKT (Tag/Kartu Bersih Tanpa Persentase) -->
+            <div class="d-flex flex-wrap gap-2">
+              <span data-i18n="skill_tjkt_1" class="px-3 py-2 rounded-4 bg-pastel-50 border border-pastel-200 text-pastel-900 small fw-semibold">
+                Instalasi Jaringan Komputer
+              </span>
+              <span data-i18n="skill_tjkt_2" class="px-3 py-2 rounded-4 bg-pastel-50 border border-pastel-200 text-pastel-900 small fw-semibold">
+                Pengkabelan LAN & Crimping
+              </span>
+              <span data-i18n="skill_tjkt_3" class="px-3 py-2 rounded-4 bg-pastel-50 border border-pastel-200 text-pastel-900 small fw-semibold">
+                Konfigurasi Dasar Router & Switch
+              </span>
+              <span data-i18n="skill_tjkt_4" class="px-3 py-2 rounded-4 bg-pastel-50 border border-pastel-200 text-pastel-900 small fw-semibold">
+                Perakitan & Perawatan Perangkat Keras
+              </span>
+              <span data-i18n="skill_tjkt_5" class="px-3 py-2 rounded-4 bg-pastel-50 border border-pastel-200 text-pastel-900 small fw-semibold">
+                Sistem Operasi & Troubleshooting Dasar
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kategori 2: Bidang Paskibra & Karakter -->
+        <div class="col-12 col-md-6">
+          <div class="h-100 bg-white rounded-5 p-4 p-sm-5 border border-rose-200 shadow-card">
+            <div class="d-flex align-items-center gap-3 mb-4">
+              <div class="cat-icon-box rounded-4 bg-rose-100 text-rose-600 d-flex align-items-center justify-content-center flex-shrink-0">
+                <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="skill_cat_paskibra" class="h5 fw-bold text-rose-700 mb-1">
+                  Paskibra & Pengembangan Diri
+                </h3>
+                <p data-i18n="skill_cat_paskibra_sub" class="extra-small text-slate-500 m-0">Aktif Sejak SMP</p>
+              </div>
+            </div>
+
+            <!-- Daftar Keahlian Paskibra (Tag/Kartu Bersih Tanpa Persentase) -->
+            <div class="d-flex flex-wrap gap-2">
+              <span data-i18n="skill_pas_1" class="px-3 py-2 rounded-4 bg-rose-50 border border-rose-200 text-rose-800 small fw-semibold">
+                Peraturan Baris-Berbaris (PBB)
+              </span>
+              <span data-i18n="skill_pas_2" class="px-3 py-2 rounded-4 bg-rose-50 border border-rose-200 text-rose-800 small fw-semibold">
+                Formasi & Variasi LKBB
+              </span>
+              <span data-i18n="skill_pas_3" class="px-3 py-2 rounded-4 bg-rose-50 border border-rose-200 text-rose-800 small fw-semibold">
+                Kedisiplinan & Ketahanan Fisik
+              </span>
+              <span data-i18n="skill_pas_4" class="px-3 py-2 rounded-4 bg-rose-50 border border-rose-200 text-rose-800 small fw-semibold">
+                Kepemimpinan & Tanggung Jawab
+              </span>
+              <span data-i18n="skill_pas_5" class="px-3 py-2 rounded-4 bg-rose-50 border border-rose-200 text-rose-800 small fw-semibold">
+                Kerja Sama & Kekompakan Tim
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BAGIAN SERTIFIKAT (DI BAWAH SKILLS) ==================== -->
+    <section id="certificates" class="container max-w-5xl py-5 scroll-mt-20">
+      <div class="text-center mb-5">
+        <span data-i18n="cert_badge" class="d-inline-block px-3 py-1 rounded-pill bg-teal-100 text-teal-700 extra-small fw-bold text-uppercase tracking-wider mb-2">
+          Pencapaian & Kompetensi
+        </span>
+        <h2 data-i18n="cert_title" class="h2 fw-extrabold text-teal-700 m-0">
+          Sertifikat & Penghargaan
+        </h2>
+      </div>
+
+      <!-- SUB-BAGIAN 1: SERTIFIKAT UTK (utk.jpeg) -->
+      <div class="mb-5">
+        <div class="bg-white rounded-5 p-4 p-sm-5 border border-pastel-200 shadow-card max-w-3xl mx-auto">
+          <div class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-2 mb-3">
+            <div>
+              <h3 data-i18n="utk_title" class="h4 fw-bold text-teal-800 m-0">
+                Sertifikat UTK
+              </h3>
+            </div>
+            <button
+              onclick="openLightbox('utk.jpeg', getTranslation('utk_title'))"
+              class="btn btn-pastel-soft align-self-start align-self-sm-center d-inline-flex align-items-center gap-2 px-3 py-2 rounded-3 small fw-semibold"
+            >
+              <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />
+              </svg>
+              <span data-i18n="view_full">Lihat Penuh</span>
+            </button>
+          </div>
+
+          <!-- Bingkai Foto Sertifikat UTK (Bersih Tanpa Label Menutupi Gambar) -->
+          <div
+            onclick="openLightbox('utk.jpeg', getTranslation('utk_title'))"
+            class="cert-preview-box position-relative rounded-4 overflow-hidden bg-pastel-50 border border-pastel-200 ratio ratio-16x9 d-flex align-items-center justify-content-center"
+          >
+            <img
+              src="utk.jpeg"
+              alt="Sertifikat UTK Alysa Nisfi Mauran"
+              class="w-100 h-100 object-fit-contain"
+              onerror="this.onerror=null; this.src='https://placehold.co/800x500/E0F2FE/0369A1?text=Sertifikat+UTK+(utk.jpeg)';"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- SUB-BAGIAN 2: 10 SERTIFIKAT LKBB PASKIBRA (SATU BARIS HORIZONTAL & BISA DIGESER PER SERTIFIKAT) -->
+      <div class="bg-white rounded-5 p-4 p-sm-5 border border-pastel-200 shadow-card">
+        <div class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3 mb-4">
+          <div>
+            <h3 data-i18n="lkbb_title" class="h4 fw-bold text-pastel-800 mb-1">
+              Sertifikat Lomba Kreasi Baris Berbaris (LKBB) Paskibra
+            </h3>
+            <p data-i18n="lkbb_hint" class="small text-slate-500 m-0">
+              Geser ke samping atau gunakan tombol panah untuk berpindah per sertifikat.
+            </p>
+          </div>
+
+          <!-- Tombol Navigasi Geser Per Sertifikat + Indikator Nomor -->
+          <div class="d-flex align-items-center gap-2 align-self-end align-self-sm-center">
+            <span id="slider-counter" class="px-3 py-1 rounded-pill bg-pastel-50 border border-pastel-200 text-pastel-800 small fw-bold">
+              1 / 10
+            </span>
+            <button
+              id="btn-prev-cert"
+              onclick="slideCert(-1)"
+              class="btn slider-nav-btn rounded-circle bg-pastel-100 text-pastel-900 d-flex align-items-center justify-content-center shadow-sm p-0"
+              aria-label="Sertifikat Sebelumnya"
+            >
+              <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+            <button
+              id="btn-next-cert"
+              onclick="slideCert(1)"
+              class="btn slider-nav-btn rounded-circle bg-pastel-400 text-white d-flex align-items-center justify-content-center shadow-sm p-0"
+              aria-label="Sertifikat Berikutnya"
+            >
+              <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Track Carousel 1 Baris Horizontal (1.jpeg - 10.jpeg) -->
+        <div id="lkbb-slider" class="cert-slider gap-3 gap-sm-4 pb-2">
+          <!-- Item Sertifikat dirender otomatis melalui JS -->
+        </div>
+
+        <!-- Indikator Titik (Dots) 1 - 10 -->
+        <div id="slider-dots" class="d-flex align-items-center justify-content-center gap-2 mt-4">
+          <!-- Dots dirender melalui JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BAGIAN KONTAK ==================== -->
+    <section id="contact" class="container max-w-4xl pt-4 pb-5 scroll-mt-20">
+      <div class="contact-card-box rounded-5 p-4 p-sm-5 border border-pastel-200 shadow-soft text-center">
+        <span data-i18n="contact_badge" class="d-inline-block px-3 py-1 rounded-pill bg-white text-rose-600 extra-small fw-bold text-uppercase tracking-wider mb-2 shadow-sm">
+          Mari Terhubung
+        </span>
+        <h2 data-i18n="contact_title" class="h2 fw-extrabold text-rose-700 mb-3">
+          Hubungi Saya
+        </h2>
+        <p data-i18n="contact_desc" class="text-slate-600 max-w-lg mx-auto mb-4">
+          Silakan hubungi saya melalui email atau kunjungi akun Instagram saya untuk berdiskusi maupun menjalin silaturahmi.
+        </p>
+
+        <div class="row g-3 max-w-2xl mx-auto">
+          <!-- Kartu Kontak Email -->
+          <div class="col-12 col-sm-6">
+            <div class="h-100 bg-white rounded-4 p-4 border border-pastel-200 shadow-sm d-flex flex-column align-items-center justify-content-between gap-3 contact-item-card">
+              <div class="d-flex flex-column align-items-center">
+                <div class="contact-icon rounded-4 bg-pastel-100 text-pastel-600 d-flex align-items-center justify-content-center mb-2">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <span class="extra-small fw-bold text-uppercase tracking-wider text-slate-400">Email</span>
+                <a href="mailto:nisfimauran@gmail.com" class="fw-bold text-slate-800 text-decoration-none mt-1 text-break">
+                  nisfimauran@gmail.com
+                </a>
+              </div>
+
+              <div class="d-flex align-items-center gap-2 w-100">
+                <a
+                  href="mailto:nisfimauran@gmail.com"
+                  data-i18n="btn_send_email"
+                  class="btn btn-pastel-primary flex-grow-1 py-2 px-3 rounded-3 small fw-bold text-white"
+                >
+                  Kirim Email
+                </a>
+                <button
+                  onclick="copyEmail()"
+                  class="btn bg-pastel-50 text-pastel-700 border border-pastel-200 p-2 rounded-3"
+                  title="Salin Email"
+                  aria-label="Salin alamat email"
+                >
+                  <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kartu Kontak Instagram -->
+          <div class="col-12 col-sm-6">
+            <div class="h-100 bg-white rounded-4 p-4 border border-pastel-200 shadow-sm d-flex flex-column align-items-center justify-content-between gap-3 contact-item-card">
+              <div class="d-flex flex-column align-items-center">
+                <div class="contact-icon rounded-4 bg-rose-100 text-rose-600 d-flex align-items-center justify-content-center mb-2">
+                  <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" stroke-width="2"></rect>
+                    <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" stroke-width="2"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke-width="2" stroke-linecap="round"></line>
+                  </svg>
+                </div>
+                <span class="extra-small fw-bold text-uppercase tracking-wider text-slate-400">Instagram</span>
+                <a
+                  href="https://www.instagram.com/awlshaa?lqvp=Zno3cndhN285MXRo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="fw-bold text-slate-800 text-decoration-none mt-1"
+                >
+                  @awlshaa
+                </a>
+              </div>
+
+              <a
+                href="https://www.instagram.com/awlshaa?lqvp=Zno3cndhN285MXRo"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="btn_visit_ig"
+                class="btn btn-rose-soft w-100 py-2 px-3 rounded-3 small fw-bold"
+              >
+                Buka Instagram
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-white border-top border-pastel-100 py-4 text-center px-3">
+    <p class="small text-slate-500 fw-medium m-0">
+      &copy; <span id="year"></span> <span class="fw-bold text-slate-700">ALYSA NISFI MAURAN</span>. <span data-i18n="footer_rights">Hak Cipta Dilindungi.</span>
+    </p>
+  </footer>
+
+  <!-- ==================== TOAST NOTIFICATION (SALIN EMAIL) ==================== -->
+  <div
+    id="toast"
+    class="custom-toast position-fixed bottom-0 start-50 translate-middle-x mb-4 px-4 py-2 rounded-4 bg-dark text-white small fw-semibold shadow-lg"
+  >
+    Email berhasil disalin!
+  </div>
+
+  <!-- ==================== BOOTSTRAP MODAL LIGHTBOX (PERBESAR SERTIFIKAT) ==================== -->
+  <div class="modal fade" id="lightboxModal" tabindex="-1" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content rounded-5 border border-pastel-200 shadow-lg p-2">
+        <div class="modal-header border-0 pb-2">
+          <h5 class="modal-title fw-bold text-slate-800 fs-6" id="lightbox-title">Sertifikat</h5>
+          <button type="button" class="btn-close bg-pastel-100 rounded-circle p-2" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <div class="rounded-4 overflow-hidden bg-pastel-50 border border-pastel-100 d-flex align-items-center justify-content-center lightbox-img-wrap">
+            <img id="lightbox-img" src="" alt="Pratinjau Sertifikat" class="img-fluid object-fit-contain" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- File JavaScript Terpisah -->
+  <script src="script.js"></script>
+</body>
+</html>

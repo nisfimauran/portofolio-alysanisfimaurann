@@ -1,0 +1,364 @@
+/* ==================== VARIABEL PALET PASTEL & TIPOGRAFI ==================== */
+:root {
+  --pastel-50: #F4FAFF;
+  --pastel-100: #E0F2FE;
+  --pastel-200: #BAE6FD;
+  --pastel-300: #7DD3FC;
+  --pastel-400: #38BDF8;
+  --pastel-600: #0284C7;
+  --pastel-700: #0369A1;
+  --pastel-800: #075985;
+  --pastel-900: #0C4A6E;
+
+  --lavender-50: #F5F3FF;
+  --lavender-100: #EDE9FE;
+  --lavender-600: #7C3AED;
+  --lavender-700: #6D28D9;
+
+  --teal-100: #CCFBF1;
+  --teal-700: #0F766E;
+  --teal-800: #115E59;
+
+  --rose-50: #FFF1F2;
+  --rose-100: #FFE4E6;
+  --rose-200: #FECDD3;
+  --rose-600: #E11D48;
+  --rose-700: #BE123C;
+  --rose-800: #9F1239;
+
+  --slate-400: #94A3B8;
+  --slate-500: #64748B;
+  --slate-600: #475569;
+  --slate-700: #334155;
+  --slate-800: #1E293B;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", "Inter", sans-serif;
+  background-color: #FFFFFF;
+  color: var(--slate-800);
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--pastel-200);
+  color: var(--pastel-900);
+}
+
+/* ==================== HELPER WARNA & UKURAN ==================== */
+.max-w-5xl { max-width: 1024px; }
+.max-w-4xl { max-width: 896px; }
+.max-w-3xl { max-width: 768px; }
+.max-w-2xl { max-width: 672px; }
+.max-w-lg { max-width: 512px; }
+
+.fw-extrabold { font-weight: 800; }
+.extra-small { font-size: 0.72rem; }
+.tracking-wider { letter-spacing: 0.05em; }
+.tracking-widest { letter-spacing: 0.1em; }
+.scroll-mt-20 { scroll-margin-top: 5rem; }
+.scroll-mt-24 { scroll-margin-top: 6rem; }
+
+.bg-pastel-50 { background-color: var(--pastel-50) !important; }
+.bg-pastel-100 { background-color: var(--pastel-100) !important; }
+.bg-pastel-400 { background-color: var(--pastel-400) !important; }
+.bg-lavender-50 { background-color: var(--lavender-50) !important; }
+.bg-lavender-100 { background-color: var(--lavender-100) !important; }
+.bg-teal-100 { background-color: var(--teal-100) !important; }
+.bg-rose-50 { background-color: var(--rose-50) !important; }
+.bg-rose-100 { background-color: var(--rose-100) !important; }
+
+.border-pastel-100 { border-color: var(--pastel-100) !important; }
+.border-pastel-200 { border-color: var(--pastel-200) !important; }
+.border-rose-200 { border-color: var(--rose-200) !important; }
+
+.text-pastel-600 { color: var(--pastel-600) !important; }
+.text-pastel-700 { color: var(--pastel-700) !important; }
+.text-pastel-800 { color: var(--pastel-800) !important; }
+.text-pastel-900 { color: var(--pastel-900) !important; }
+.text-lavender-600 { color: var(--lavender-600) !important; }
+.text-lavender-700 { color: var(--lavender-700) !important; }
+.text-teal-700 { color: var(--teal-700) !important; }
+.text-teal-800 { color: var(--teal-800) !important; }
+.text-rose-600 { color: var(--rose-600) !important; }
+.text-rose-700 { color: var(--rose-700) !important; }
+.text-rose-800 { color: var(--rose-800) !important; }
+.text-slate-400 { color: var(--slate-400) !important; }
+.text-slate-500 { color: var(--slate-500) !important; }
+.text-slate-600 { color: var(--slate-600) !important; }
+.text-slate-700 { color: var(--slate-700) !important; }
+.text-slate-800 { color: var(--slate-800) !important; }
+
+.shadow-soft { box-shadow: 0 10px 40px -10px rgba(14, 165, 233, 0.16); }
+.shadow-card { box-shadow: 0 4px 24px -4px rgba(186, 230, 253, 0.45); }
+
+/* ==================== LATAR MESH PASTEL ==================== */
+.bg-pastel-mesh {
+  background-color: #FFFFFF;
+  background-image: 
+    radial-gradient(at 15% 10%, rgba(224, 242, 254, 0.85) 0px, transparent 50%),
+    radial-gradient(at 85% 15%, rgba(237, 233, 254, 0.65) 0px, transparent 50%),
+    radial-gradient(at 50% 85%, rgba(255, 241, 242, 0.75) 0px, transparent 60%);
+}
+
+/* ==================== NAVBAR & LANGUAGE SWITCHER ==================== */
+.backdrop-blur {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.brand-avatar {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, var(--pastel-300), var(--pastel-600));
+  transition: transform 0.2s ease;
+}
+
+.brand-group:hover .brand-avatar {
+  transform: scale(1.06);
+}
+
+.nav-link-custom {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--slate-600);
+  transition: color 0.2s ease;
+}
+
+.nav-link-custom:hover {
+  color: var(--pastel-600);
+}
+
+.mobile-nav a {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--slate-600);
+}
+
+.mobile-nav a:hover {
+  background-color: var(--pastel-100);
+  color: var(--pastel-700);
+}
+
+.lang-btn-active {
+  background-color: var(--pastel-400) !important;
+  color: #FFFFFF !important;
+  font-size: 0.75rem;
+}
+
+.lang-btn-inactive {
+  background-color: transparent !important;
+  color: var(--slate-600) !important;
+  font-size: 0.75rem;
+}
+
+.lang-btn-inactive:hover {
+  color: var(--pastel-700) !important;
+}
+
+/* ==================== HERO SECTION & NAMA GRADASI BIRU-PUTIH ==================== */
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  display: inline-block;
+  animation: pulseAnim 2s infinite;
+}
+
+@keyframes pulseAnim {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(1.25); }
+}
+
+.profile-wrapper {
+  max-width: 320px;
+}
+
+.profile-glow {
+  position: absolute;
+  inset: -8px;
+  background: linear-gradient(135deg, var(--pastel-200), var(--pastel-100), var(--pastel-300));
+  opacity: 0.85;
+  filter: blur(8px);
+}
+
+.profile-ring {
+  border: 4px solid var(--pastel-100);
+}
+
+.name-banner {
+  background: linear-gradient(135deg, #0284C7 0%, #38BDF8 55%, #7DD3FC 100%);
+  box-shadow: 0 10px 28px -8px rgba(2, 132, 199, 0.4);
+  border: 2px solid #FFFFFF;
+}
+
+.hero-gradient-name {
+  font-size: clamp(1.55rem, 4vw, 2.75rem);
+  letter-spacing: -0.02em;
+  background: linear-gradient(180deg, #FFFFFF 25%, #E0F2FE 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 4px rgba(12, 74, 110, 0.25));
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+.animate-float {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+/* ==================== BADGE IDENTITAS & KARTU ==================== */
+.identity-badge {
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.identity-badge:hover {
+  border-color: var(--pastel-400) !important;
+  transform: translateY(-2px);
+}
+
+.badge-icon-box {
+  width: 34px;
+  height: 34px;
+}
+
+.mini-icon {
+  width: 36px;
+  height: 36px;
+}
+
+.cat-icon-box {
+  width: 44px;
+  height: 44px;
+}
+
+/* ==================== SERTIFIKAT & SLIDER HORIZONTAL ==================== */
+.btn-pastel-soft {
+  background-color: var(--pastel-100);
+  color: var(--pastel-800);
+  border: none;
+}
+
+.btn-pastel-soft:hover {
+  background-color: var(--pastel-200);
+  color: var(--pastel-900);
+}
+
+.cert-preview-box {
+  cursor: pointer;
+}
+
+.cert-preview-box img {
+  transition: transform 0.3s ease;
+}
+
+.cert-preview-box:hover img {
+  transform: scale(1.02);
+}
+
+.slider-nav-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+}
+
+.cert-slider {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.cert-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.cert-slide-item {
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+}
+
+@media (min-width: 768px) {
+  .cert-slide-item {
+    flex: 0 0 82%;
+  }
+}
+
+.slider-dot-btn {
+  height: 10px;
+  border: none;
+  padding: 0;
+  transition: all 0.25s ease;
+}
+
+.slider-dot-active {
+  width: 28px;
+  background-color: var(--pastel-400);
+}
+
+.slider-dot-inactive {
+  width: 10px;
+  background-color: var(--pastel-200);
+}
+
+/* ==================== KONTAK, TOAST & LIGHTBOX ==================== */
+.contact-card-box {
+  background: linear-gradient(135deg, rgba(224, 242, 254, 0.85), #FFFFFF, rgba(255, 228, 230, 0.65));
+}
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+}
+
+.contact-item-card {
+  transition: border-color 0.2s ease;
+}
+
+.contact-item-card:hover {
+  border-color: var(--pastel-400) !important;
+}
+
+.btn-pastel-primary {
+  background-color: var(--pastel-400);
+  border: none;
+}
+
+.btn-pastel-primary:hover {
+  background-color: var(--pastel-600);
+}
+
+.btn-rose-soft {
+  background-color: var(--rose-100);
+  color: var(--rose-800);
+  border: none;
+}
+
+.btn-rose-soft:hover {
+  background-color: var(--rose-200);
+  color: var(--rose-800);
+}
+
+.custom-toast {
+  z-index: 1080;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.custom-toast.show-toast {
+  opacity: 1;
+}
+
+.lightbox-img-wrap img {
+  max-height: 72vh;
+}
